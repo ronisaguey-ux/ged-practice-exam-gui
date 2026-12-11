@@ -15,7 +15,7 @@ import json
 import sys
 import os
 
-WATER_DIR = "/home/roni/Roni_workspace/water-bot"
+WATER_DIR = "/home/roni/Roni_workspace/products/bots/water-bot"
 sys.path.insert(0, WATER_DIR)
 
 try:
