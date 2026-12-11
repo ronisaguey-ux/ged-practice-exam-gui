@@ -1,0 +1,5 @@
+{"ts": 1795642952.544, "subject": "live", "requested": 1, "applied": 1, "before": 0, "after": 1, "reason": "mat-076 regraded: key was wrong (128 for a 20%-markup question); student's 54 was correct. Awarding what the app would have given.", "streak_after": 1}
+{"ts": 1795644861.227, "subject": "mega", "requested": 1, "applied": 1, "before": -1, "after": 0, "reason": "mat-063 was mis-keyed (21 instead of 7.5); student's 7.5 was correct. Awarding what the app would have given.", "streak_after": 1}
+{"ts": 1795645105.331, "subject": "mega", "requested": 5, "applied": 5, "before": -1, "after": 4, "reason": "sync test"}
+{"ts": 1795645122.021, "subject": "mega", "requested": -5, "applied": -4, "before": 4, "after": 0, "reason": "sync test revert"}
+{"ts": 1795645492.768, "subject": "science", "requested": 1, "applied": 2, "before": -2, "after": 0, "reason": "sci-031 key was a rule ('pH 7 is neutral') instead of the answer; student's 'water' is correct (pH 7 in the table) and was graded wrong.", "streak_after": 1}
