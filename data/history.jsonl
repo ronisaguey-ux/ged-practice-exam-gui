@@ -1,0 +1,49 @@
+{"ts": 1795642185.189, "id": "mat-031", "subject": "math", "type": "fib", "skill": "", "correct": false, "given": " x=8", "expected": "5"}
+{"ts": 1795642249.785, "id": "mat-076", "subject": "math", "type": "fib", "skill": "", "correct": false, "given": "54", "expected": "128"}
+{"ts": 1795642657.113, "id": "mat-076", "subject": "math", "type": "fib", "skill": "", "correct": true, "given": "54", "expected": "54", "regraded": true, "regraded_ts": 1795642249.785, "previous_correct": false, "reason": "Bank key was corrupted (answer 128 with explanation '2^7 = 128' for a 20%-markup price question). Student answered 54, which is correct; bank already patched to 54."}
+{"ts": 1795642999.025, "id": "rla-026", "subject": "rla", "type": "fib", "skill": "", "correct": true, "given": "had started", "expected": "had started"}
+{"ts": 1795644815.36, "id": "mat-063", "subject": "math", "type": "fib", "skill": "", "correct": false, "given": "7.5", "expected": "21"}
+{"ts": 1795644861.218, "id": "mat-063", "subject": "math", "type": "fib", "skill": "", "correct": true, "given": "7.5", "expected": "7.5", "regraded": true, "regraded_ts": 1795644815.36, "previous_correct": false, "reason": "Bank key 21 was wrong for a proportion question (3 cups per 12 cookies): correct answer is 7.5 cups for 30 cookies. Student answered 7.5."}
+{"ts": 1795645092.31, "id": "var-010", "subject": "math", "type": "fib", "skill": "", "correct": false, "given": "12", "expected": "100"}
+{"ts": 1795645339.133, "id": "mat-053", "subject": "math", "type": "fib", "skill": "", "correct": false, "given": "15", "expected": "3 standard deviations"}
+{"ts": 1795645384.085, "id": "rla-019", "subject": "rla", "type": "fib", "skill": "", "correct": false, "given": "I wasn't on time because the train was late", "expected": "\"Because the train was late, we missed the beginning.\" (Add an independent clause.)"}
+{"ts": 1795645487.87, "id": "sci-031", "subject": "science", "type": "open", "skill": "", "correct": null, "given": "water", "expected": "Water (pH 7).", "regraded": true, "regraded_ts": null, "previous_correct": null, "reason": "Key was a rule ('pH 7 is neutral') rather than the answer; student's 'water' is correct (pH 7 in the table)."}
+{"ts": 1795645654.062, "id": "sci-072", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795645654.719, "id": "sci-073", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795645655.373, "id": "sci-010", "subject": "science", "type": "mcq", "skill": "", "correct": false, "given": "A", "expected": "D"}
+{"ts": 1795645656.027, "id": "sci-011", "subject": "science", "type": "mcq", "skill": "", "correct": false, "given": "A", "expected": "B"}
+{"ts": 1795645656.689, "id": "sci-012", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795645657.341, "id": "var-003", "subject": "science", "type": "mcq", "skill": "", "correct": false, "given": "A", "expected": "B"}
+{"ts": 1795645657.996, "id": "sci-052", "subject": "science", "type": "mcq", "skill": "", "correct": false, "given": "A", "expected": "B"}
+{"ts": 1795645658.651, "id": "sci-053", "subject": "science", "type": "mcq", "skill": "", "correct": false, "given": "A", "expected": "C"}
+{"ts": 1795645659.307, "id": "sci-054", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795645677.545, "id": "sci-031", "subject": "science", "type": "open", "skill": "", "correct": true, "given": "water", "expected": "water", "regraded": true, "regraded_ts": 1795645487.87, "previous_correct": null, "reason": "tutor correction"}
+{"ts": 1795645711.783, "id": "sci-031", "subject": "science", "type": "open", "skill": "", "correct": true, "given": "water", "expected": "Water", "regraded": true, "regraded_ts": 1795645677.545, "previous_correct": true, "reason": "Key was a rule rather than an answer; 'water' is correct (pH 7 in the table)."}
+{"ts": 1795645953.218, "id": "sci-032", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "C", "expected": "C"}
+{"ts": 1795646004.226, "id": "sci-080", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795646016.051, "id": "sci-081", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795646028.876, "id": "sci-082", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795646068.308, "id": "var-008", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795646076.732, "id": "sci-063", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795646259.037, "id": "sci-064", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795646280.613, "id": "sci-021", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795646290.973, "id": "sci-022", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795646307.861, "id": "sci-023", "subject": "science", "type": "mcq", "skill": "", "correct": false, "given": "C", "expected": "B"}
+{"ts": 1795647160.302, "id": "sci-043", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795647169.877, "id": "sci-044", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795647177.461, "id": "sci-045", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795647217.141, "id": "sci-085", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795647239.43, "id": "sci-086", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795647251.99, "id": "sci-087", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795647257.254, "id": "sci-065", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795647337.358, "id": "sci-066", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795647371.935, "id": "sci-040", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795647383.063, "id": "sci-041", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795647388.135, "id": "sci-042", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "A", "expected": "A"}
+{"ts": 1795647411.247, "id": "sci-083", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795647418.951, "id": "sci-084", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795647478.576, "id": "var-007", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795647543.836, "id": "sci-016", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795647808.503, "id": "sci-001", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
+{"ts": 1795647817.655, "id": "sci-002", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "C", "expected": "C"}
+{"ts": 1795647829.744, "id": "sci-003", "subject": "science", "type": "mcq", "skill": "", "correct": true, "given": "B", "expected": "B"}
