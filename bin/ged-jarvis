@@ -13,7 +13,7 @@ export PATH="$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
 
 SESSION=jarvis
 CONFIG_HOME="$HOME/.config/ged-tutor"
-APP="/home/roni/Roni_workspace/ged-practice-exam-gui"
+APP="/home/roni/Roni_workspace/learning/practice-exams/ged-practice-exam-gui"
 SID_FILE="$HOME/.local/state/opencode/ged_tutor_session"
 DEFAULT_SID="ses_jarvisr2"
 mkdir -p "$(dirname "$SID_FILE")"
